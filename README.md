@@ -24,8 +24,8 @@ filled to start applying, build it up as you go, and lead with the capabilities 
 are most confident explaining.
 -->
 
-**Name:** [Collins Kofi Aboagye]
-**LinkedIn:** [www.linkedin.com/in/kofi-aboagye]
+**Name:** Collins Kofi Aboagye
+**LinkedIn:** www.linkedin.com/in/kofi-aboagye
 **GitHub:** [github.com/collinsaboagye2]
 **Status:** In progress
 
